@@ -9,8 +9,8 @@ Both ways will be described in this document.
 
 1. Prerequisites: docker, docker-compose
 2. Create an installation folder:
-	2.1 `cfmtoolbox-webeditor`
-	2.2 `cd cfmtoolbox-webeditor`
+    1. `mkdir cfmtoolbox-webeditor`
+    2. `cd cfmtoolbox-webeditor`
 3. Create a `compose.yaml` file with the following content:
 ```yaml
 services:
