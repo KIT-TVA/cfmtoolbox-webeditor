@@ -21,7 +21,7 @@ The CFM-Toolbox Webeditor is a web-based application designed to facilitate the 
 - **CFM Validation**: Ensure the integrity and correctness of your CFMs.
 
 ## Installation
-For installation instructions see [[INSTALLATION.md]]
+For installation instructions see [INSTALLATION](INSTALLATION.md)
 
 ## Development
 

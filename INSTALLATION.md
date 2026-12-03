@@ -48,7 +48,7 @@ services:
     build:
       context: backend/Dockerfile
       args:
-	CFM_TOOLBOX_BACKEND: "<your backend IP or hostanme>"
+        CFM_TOOLBOX_BACKEND: "<your backend IP or hostanme>"
     ports:
       - "3001:8000"
     environment:
