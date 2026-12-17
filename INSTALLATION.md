@@ -41,14 +41,16 @@ use the following instructions.
 
 1. Prerequisites: git, docker, docker-compose
 2. Clone this repository:
-	2.1 `git clone https://github.com/KIT-TVA/cfmtoolbox-webeditor.git`
-	2.2 `cd cfmtoolbox-webeditor`
+  ```bash
+  git clone https://github.com/KIT-TVA/cfmtoolbox-webeditor.git
+  cd cfmtoolbox-webeditor
+  ```
 3. Create a `compose.yaml` file with the following content:
 ```yaml
 services:
   backend:
     build:
-      context: backend/Dockerfile
+      context: backend/
       args:
         CFM_TOOLBOX_BACKEND: "<your backend IP or hostanme>"
     ports:
@@ -56,7 +58,7 @@ services:
     environment:
       ALLOWED_ORIGINS: '["<your frontend IP or hostname>"]'
   frontend:
-    build: frontend/Dockerfile
+    build: frontend/
     ports:
       - "80:3000"
     depends_on:
